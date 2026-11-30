@@ -3,12 +3,12 @@
     <channel>
         <title>Queries</title>
         <item>
-            <title>0.0.13</title>
-            <pubDate>Mon, 23 Nov 2026 02:26:57 +0000</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.0.13</sparkle:shortVersionString>
+            <title>0.0.14</title>
+            <pubDate>Mon, 30 Nov 2026 20:00:36 +0000</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.0.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/queries-v0.0.13/Queries.dmg" length="1992505" type="application/octet-stream" sparkle:edSignature="Mspo/rOceEcjkZm/fupeolvGbXRG1Qb8TtfrtTpzy4q/2NrS0UMAqssStu7p5KxPcLaMfZsVPW3OK+MC1J+jAg=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/queries-v0.0.14/Queries.dmg" length="2021412" type="application/octet-stream" sparkle:edSignature="U7s5ZGeXiJMcDgtBG7F9ZWwWZyKxjuLGK/quunNftyXYfl6uY39eEdw/5UT3cFTbWs1b91JRfcSF5bbju+9sAQ=="/>
         </item>
     </channel>
 </rss>
