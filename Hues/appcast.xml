@@ -3,12 +3,12 @@
     <channel>
         <title>Hues</title>
         <item>
-            <title>0.0.14</title>
-            <pubDate>Tue, 01 Dec 2026 11:49:25 +0000</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.0.14</sparkle:shortVersionString>
+            <title>0.0.15</title>
+            <pubDate>Thu, 03 Dec 2026 14:57:16 +0000</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.0.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/hues-v0.0.14/Hues.dmg" length="1746596" type="application/octet-stream" sparkle:edSignature="wX7C7/phn7wBRPJ2GCr+b9wmxtz9JuIX7rko27LbCDH9T7IURntsvc1bB61YsPyHS6kvE/8nLJXyUkU0j4ULBw=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/hues-v0.0.15/Hues.dmg" length="1767468" type="application/octet-stream" sparkle:edSignature="USUqhBK1kP5nv9A9ynvxDSZiamz6vnV79FeaffvdP2lyOINbTkRPapNYYajstrAsxMFhv1JAQFzXvLaZPIzPDA=="/>
         </item>
     </channel>
 </rss>
