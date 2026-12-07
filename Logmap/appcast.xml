@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Logmap</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 07 Dec 2026 18:28:45 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/logmap-v0.1.0/Logmap.dmg" length="2937352" type="application/octet-stream" sparkle:edSignature="2CQJkhPG/mUIi8AXCUilfL+JlCLe8acXOb1Hd5CoYOoYmYZij6A4l6gwDP3UCEaInsmoXMK9rJ0fJ3kisy1bDA=="/>
+        </item>
+    </channel>
+</rss>
