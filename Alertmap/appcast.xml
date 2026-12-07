@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Alertmap</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 07 Dec 2026 18:25:48 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/alertmap-v0.1.0/Alertmap.dmg" length="3045134" type="application/octet-stream" sparkle:edSignature="Zmrkn/SlTfO6+yKcyogY7357qDMyHb7LTwKzsznexEBmgTZQstwWwWkTYvHpn84vhNka9aAuWpFJ1q6By559AA=="/>
+        </item>
+    </channel>
+</rss>
