@@ -3,13 +3,13 @@
     <channel>
         <title>Logmap</title>
         <item>
-            <title>0.1.1</title>
-            <pubDate>Mon, 07 Dec 2026 20:58:07 +0000</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <title>0.1.2</title>
+            <pubDate>Mon, 07 Dec 2026 21:34:50 +0000</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/logmap-v0.1.1/Logmap.dmg" length="2925423" type="application/octet-stream" sparkle:edSignature="gnhAzpJftdQkKCX0ioOFfRqPHzlhZqAiEyEY6oI/McjtevO7EQQzrV5vJJ18s6cYr2wdjw/h2JN2M8H0w9PZDw=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/logmap-v0.1.2/Logmap.dmg" length="2925662" type="application/octet-stream" sparkle:edSignature="REWEcx4ZcjDYFM032Z+NE8cwhYQ4buV2uA8JOTW7vxp4SOX9kuy4QBubWPYFPsFFvkzUMsrMXeyQKopmBYXHDw=="/>
         </item>
     </channel>
 </rss>
