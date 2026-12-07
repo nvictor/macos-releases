@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Tracemap</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 07 Dec 2026 18:36:02 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/tracemap-v0.1.0/Tracemap.dmg" length="3031957" type="application/octet-stream" sparkle:edSignature="zqBvdJU0Q+Mze4rL9RYI9LzkPXWw+WDtR1UCH5qe3L8aOZr+ek8XGxCRpzJ3ocqpcuaK6ToIIPtqEPngA+SyBg=="/>
+        </item>
+    </channel>
+</rss>
