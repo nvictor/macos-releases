@@ -3,13 +3,13 @@
     <channel>
         <title>Framed</title>
         <item>
-            <title>0.0.29</title>
-            <pubDate>Tue, 08 Dec 2026 17:48:15 +0000</pubDate>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>0.0.29</sparkle:shortVersionString>
+            <title>0.0.30</title>
+            <pubDate>Tue, 08 Dec 2026 17:56:21 +0000</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>0.0.30</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/framed-v0.0.29/Framed.dmg" length="1352944" type="application/octet-stream" sparkle:edSignature="+Z6bf/fSlYTP+IQsdGAoI7AtZk5gAJ+a4hrsgDrHjR+Lw6qBmULO+nyuXag0+MKoYBZBz2YV6PdNYuja9sYZBA=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/framed-v0.0.30/Framed.dmg" length="1352972" type="application/octet-stream" sparkle:edSignature="Aabj/K4N8ONHkR/P7Fult1qpfr0qPnAInlHpOT0a8RBjFa8Mw7/E3GD+OBrlVJHCNE6ZOk7BIt2W4AQFuJ13DA=="/>
         </item>
     </channel>
 </rss>
