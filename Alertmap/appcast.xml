@@ -3,13 +3,13 @@
     <channel>
         <title>Alertmap</title>
         <item>
-            <title>0.4.0</title>
-            <pubDate>Tue, 08 Dec 2026 02:52:20 +0000</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <title>0.4.1</title>
+            <pubDate>Tue, 08 Dec 2026 03:07:02 +0000</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/alertmap-v0.4.0/Alertmap.dmg" length="3062514" type="application/octet-stream" sparkle:edSignature="VEfxbgiNw/SNqAuQk3Fbk54c4GLX7ei5BQ2ZC9yxUKDajzANCGQNrSwLepJvzjQspMSjl1U2KNpMzgKC2DAqBg=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/alertmap-v0.4.1/Alertmap.dmg" length="3063084" type="application/octet-stream" sparkle:edSignature="vwjxZWVGj7ACunqejUaCVYX3/cYNUoAXhPJVkM8GGajptdV73SqxI93m5LOoJQlqiQb0snrxTkmtlJe15ZdZBw=="/>
         </item>
     </channel>
 </rss>
