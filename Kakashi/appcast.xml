@@ -3,13 +3,13 @@
     <channel>
         <title>Kakashi</title>
         <item>
-            <title>0.0.14</title>
-            <pubDate>Fri, 11 Dec 2026 02:15:25 +0000</pubDate>
-            <sparkle:version>13.1</sparkle:version>
-            <sparkle:shortVersionString>0.0.14</sparkle:shortVersionString>
+            <title>0.0.15</title>
+            <pubDate>Fri, 11 Dec 2026 02:23:07 +0000</pubDate>
+            <sparkle:version>14.1</sparkle:version>
+            <sparkle:shortVersionString>0.0.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/kakashi-v0.0.14/Kakashi.dmg" length="2786808" type="application/octet-stream" sparkle:edSignature="7Cl6kIt7qTqAaVLwsY123sdz9dNmq1Y6A4HzKJ+znBx63v9h31GHSRFJBgAhXoe9ZVw7Mdo9pZidkdVRittYCw=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/kakashi-v0.0.15/Kakashi.dmg" length="2777419" type="application/octet-stream" sparkle:edSignature="7dMz8ol13rrIYD0bFNF8sVir96a8k81/SthQQuPvsM+vKz0rtH2dwNexml78uRIL4g2lgru4hEbBbZG7gBFBCA=="/>
         </item>
     </channel>
 </rss>
