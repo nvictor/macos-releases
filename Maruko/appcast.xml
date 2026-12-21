@@ -3,13 +3,13 @@
     <channel>
         <title>Maruko</title>
         <item>
-            <title>0.0.46</title>
-            <pubDate>Mon, 21 Dec 2026 03:01:17 +0000</pubDate>
-            <sparkle:version>46</sparkle:version>
-            <sparkle:shortVersionString>0.0.46</sparkle:shortVersionString>
+            <title>0.0.47</title>
+            <pubDate>Mon, 21 Dec 2026 16:07:47 +0000</pubDate>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>0.0.47</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/maruko-v0.0.46/Maruko.dmg" length="1490093" type="application/octet-stream" sparkle:edSignature="Wu0VsFdIGrfh5R3+nDcj5umzyTn4Cxb4T5cFW9izOnd1yC5r5QFuskc//RiCnhjiUNufoRAHtDl4ZTZHA0AODw=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/maruko-v0.0.47/Maruko.dmg" length="1558701" type="application/octet-stream" sparkle:edSignature="/qWhIQUog5rNNd2NFMjQkpNuUIRYT1IHyP2Y2zOIt6NXOwno+kcfIShQTBap1qkCiKi1porVH4ERP7/c/fGABA=="/>
         </item>
     </channel>
 </rss>
