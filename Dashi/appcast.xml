@@ -3,13 +3,13 @@
     <channel>
         <title>Dashi</title>
         <item>
-            <title>0.0.25</title>
-            <pubDate>Wed, 16 Dec 2026 19:19:56 +0000</pubDate>
-            <sparkle:version>24.1</sparkle:version>
-            <sparkle:shortVersionString>0.0.25</sparkle:shortVersionString>
+            <title>0.0.26</title>
+            <pubDate>Tue, 22 Dec 2026 18:40:20 +0000</pubDate>
+            <sparkle:version>25.1</sparkle:version>
+            <sparkle:shortVersionString>0.0.26</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/dashi-v0.0.25/Dashi.dmg" length="2011807" type="application/octet-stream" sparkle:edSignature="4H/x7JVQx1nEq6LOLoMq8pUGxFq5UzZshaY5yrmxCqvtMbwDBDt8obVN/2cyHBsatkKFwV+/IOXNTmZLHToqCg=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/dashi-v0.0.26/Dashi.dmg" length="2012283" type="application/octet-stream" sparkle:edSignature="a2qClnp8YZ6ulofyNd//pJ5eUktr5/DFLAngmnxsTmyC5Xv/H0wVF02qDDEOeFsmaDlsb+lQ38JBAxbiKt4pCQ=="/>
         </item>
     </channel>
 </rss>
