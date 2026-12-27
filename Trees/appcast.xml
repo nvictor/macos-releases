@@ -3,13 +3,13 @@
     <channel>
         <title>Trees</title>
         <item>
-            <title>0.1.10</title>
-            <pubDate>Fri, 25 Dec 2026 01:58:25 +0000</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+            <title>0.1.11</title>
+            <pubDate>Sun, 27 Dec 2026 23:44:41 +0000</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/trees-v0.1.10/Trees.dmg" length="2272340" type="application/octet-stream" sparkle:edSignature="s+4sEVPH5ULO/Dp2zSTUjNiSASDMLXWkshTA8uLuJdcqa1e6NOtfEyUUaN2Ie6XLY9FypUXNqwHRlWgllXvNBg=="/>
+            <enclosure url="https://github.com/nvictor/macos-releases/releases/download/trees-v0.1.11/Trees.dmg" length="4501161" type="application/octet-stream" sparkle:edSignature="x6H9JoD6wpDKEEAzhnd5HajYDv2aHnZJjlaEVbg1Qe5H8PkLnkM2hHIJO1PG39LVmv3zsjSrAUonCeB+1OEXAw=="/>
         </item>
     </channel>
 </rss>
